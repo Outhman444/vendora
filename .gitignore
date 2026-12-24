@@ -22,3 +22,5 @@ tasks/
 .mcp.json
 opencode.json
 version.txt
+
+.env
